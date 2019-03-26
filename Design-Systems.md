@@ -1,0 +1,6 @@
+* https://designsystem.digital.gov/
+* https://www.lightningdesignsystem.com/
+* http://ebay.github.io/mindpatterns/index.html
+* https://design-system.service.gov.uk/
+* https://designsystem.gov.au/
+
