@@ -1,0 +1,1 @@
+* US State Laws: https://www.3playmedia.com/2017/06/30/texas-state-web-accessibility-laws/
