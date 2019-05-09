@@ -1,0 +1,1 @@
+* Accessibility is not a constraint: It is a design philosophy that encourages you to make better choices for your users, and helps you focus on what really matters.
