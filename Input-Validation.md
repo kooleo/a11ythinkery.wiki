@@ -1,0 +1,1 @@
+* Note that using `aria-describedby` to point to an element with `role="alert"` will not work in most screen readers. The contents of `role="alert"` will not included in the accessible description.
