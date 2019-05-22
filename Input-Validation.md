@@ -1,1 +1,2 @@
 * Note that using `aria-describedby` to point to an element with `role="alert"` will not work in most screen readers. The contents of `role="alert"` will not included in the accessible description.
+* Consider using `aria-live="polite"` as an alternative to `role="alert"`. The `aria-live` property can be used on an element that will update, creating a live region. This is particularly useful for notifications that appear before submitting the form (such as on-blur).
