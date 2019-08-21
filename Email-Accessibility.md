@@ -1,0 +1,1 @@
+https://www.emailonacid.com/blog/article/email-development/email-accessibilty-in-2017/
